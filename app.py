@@ -17,7 +17,7 @@ def hello():
     global counter
     counter += 1
     msg = random.choice(messages)
-    return f"Цю сторінку відвідали {counter} разів!<br>{msg}"
+    return f"Цю сторінку відвідали {counter} разів!<br>{msg} UPDATE"
     
 
 if __name__ == "__main__":
